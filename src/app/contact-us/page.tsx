@@ -27,7 +27,7 @@ export default function Contact() {
             >
               {/* <Link href="mailto:sanafarasat786@gmail.com?subject=Let's%20Work%20Together&body=Hi%20Sana%2C%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20love%20to%20discuss..."> */}
               <Link href="mailto:sanafarasat786@gmail.com">
-                <IoMail className="mr-3 text-2xl" /> Hire Me / Let's Talk
+                <IoMail className="mr-3 text-2xl" /> Hire Me / Let&apos;s Talk
               </Link>
             </Button>
           </div>
